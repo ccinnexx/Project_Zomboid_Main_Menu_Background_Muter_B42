@@ -2,4 +2,5 @@ name=Mute Main Menu background sounds
 id=MuteMainMenuBGSounds
 
 description=Removes background sounds from the main menu: wind, rain, and thunderstorms
+url=https://steamcommunity.com/linkfilter/?u=https://github.com/ccinnexx/Project_Zomboid_Main_Menu_Background_Muter_B42
 author=ccinnexx
